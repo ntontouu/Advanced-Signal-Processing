@@ -1,18 +1,44 @@
-﻿# Advanced Signal Processing (Προηγμένες Τεχνικές Επεξεργασίας Σήματος)
+Markdown
+# 2η Σειρά Εργαστηριακών Ασκήσεων — Σήματα Διακριτού Χρόνου & Απεικόνιση
 
-Repository for coursework, laboratory exercises, and projects for the **Advanced Signal Processing** course at the **University of Ioannina, Department of Informatics and Telecommunications**.
+Υλοποιήσεις επεξεργασίας, ανάγνωσης και απεικόνισης σημάτων διακριτού χρόνου σε MATLAB/Octave στα πλαίσια του μαθήματος **Προηγμένες Τεχνικές Επεξεργασίας Σήματος**.
 
-## 📚 Course Structure & Lab Branches
-Each laboratory assignment and project series is maintained in an isolated branch:
-- [`lab-01`](https://github.com/ntontouu/Advanced-Signal-Processing/tree/lab-01): 1η Σειρά Εργαστηριακών Ασκήσεων — Μαθαίνοντας στο MATLAB (Πίνακες, Συναρτήσεις, Αρχεία, Γραφικά).
-- `lab-02`: 2η Σειρά Εργαστηριακών Ασκήσεων — Σήματα Διακριτού Χρόνου, Απεικόνιση, Διαχείριση Αρχείων & Βασικά Είδη Σημάτων *(Upcoming)*.
-- `lab-03`: 3η Σειρά Εργαστηριακών Ασκήσεων — Απόκριση Συστήματος & Συνέλιξη *(Upcoming)*.
+## 📚 Περιεχόμενα
+1. [Περιγραφή Ασκήσεων](#-περιγραφή-ασκήσεων)
+2. [Δομή Αρχείων](#-δομή-αρχείων)
+3. [Εκτέλεση](#-εκτέλεση)
+4. [Στοιχεία Φοιτητή](#-στοιχεία-φοιτητή)
 
-## 🛠️ Environment & Prerequisites
-- **Environment:** MATLAB or [GNU Octave](https://octave.org/)
-- **Version Control:** Git & GitHub
+## 🔍 Περιγραφή Ασκήσεων
+- **Άσκηση 1 (`program23a.m`):** Ορισμός δύο διακριτών σημάτων $x_1, x_2$ μήκους 10 δειγμάτων, εύρεση μέγιστων τιμών μέσω ταξινόμησης (`sort`), υπολογισμός της διαφοράς $x_3$ χωρίς δομή `if/else` και απεικόνιση σε δύο υπογραφήματα (`subplot`, `line`).
+- **Άσκηση 2 (`sread.m`, `program23b.m`):**
+  - Υλοποίηση συνάρτησης `sread.m` χαμηλού επιπέδου (`fopen`, `fgetl`, `ftell`, `fseek`, `fscanf`) για παράκαμψη κεφαλίδων και ανάγνωση του 12-κάναλου ηλεκτροκαρδιογραφήματος `ecg.txt` (επιλογή Lead II / 2ης στήλης).
+  - Έλεγχος ύπαρξης αρχείου με `exist`, απεικόνιση του αρχικού σήματος, τριπλασιασμός πλάτους με `arrayfun` και κοινή σχεδίαση με `hold on`.
+- **Άσκηση 3 (`program23c.m`):** Απομόνωση του υποσήματος από τη θέση 100 έως τη θέση 1000 (901 δείγματα) με χρήση λογικής μάσκας (boolean mask) και απεικόνιση με διατήρηση των πραγματικών δεικτών `[100, 1000]`, αναδεικνύοντας δύο διαδοχικά συμπλέγματα QRS.
 
-## 📝 Author
-- **Student:** Maria Alexandra Ndontou (ΜΑΡΙΑ ΑΛΕΞΑΝΔΡΑ ΝΤΟΝΤΟΥ)
-- **ID:** 263
-- **Academic Entity:** University of Ioannina — Department of Informatics and Telecommunications
+## 🛠️ Δομή Αρχείων
+- `lab_02/code_files/`: Όλα τα `.m` scripts (`sread.m`, `program23a.m`, `program23b.m`, `program23c.m`) και το αρχείο δεδομένων `ecg.txt`.
+- `lab_02/2ο_σετ_πτεσ_ντοντου_263.pdf`: Η τελική αναφορά της 2ης εργαστηριακής σειράς.
+
+## 🚀 Εκτέλεση
+Μέσα σε περιβάλλον MATLAB ή GNU Octave:
+```matlab
+cd lab_02/code_files/
+program23a
+program23b
+program23c
+```
+## 📝 Στοιχεία Φοιτητή
+Ονοματεπώνυμο: Μαρία Αλεξάνδρα Ντόντου
+
+ΑΜ: 263
+
+Τμήμα: Πληροφορικής και Τηλεπικοινωνιών, Πανεπιστήμιο Ιωαννίνων
+
+## 3. Κάνε Push το `lab-02` (χωρίς Pull Request)
+
+```bash
+git add .
+git commit -m "Add 2nd lab series: MATLAB scripts, ECG dataset, report and README"
+git push -u origin lab-02
+```
