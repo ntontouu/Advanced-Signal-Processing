@@ -34,11 +34,3 @@ program23c
 ΑΜ: 263
 
 Τμήμα: Πληροφορικής και Τηλεπικοινωνιών, Πανεπιστήμιο Ιωαννίνων
-
-## 3. Κάνε Push το `lab-02` (χωρίς Pull Request)
-
-```bash
-git add .
-git commit -m "Add 2nd lab series: MATLAB scripts, ECG dataset, report and README"
-git push -u origin lab-02
-```
